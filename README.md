@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0980-unique-paths-iii](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0980-unique-paths-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
+| [1854-maximum-population-year](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1854-maximum-population-year) |
 | [1920-build-array-from-permutation](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [1991-find-the-middle-index-in-array](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1991-find-the-middle-index-in-array) |
 ## Hash Table
@@ -121,5 +122,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
+| [1854-maximum-population-year](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1854-maximum-population-year) |
 | [1991-find-the-middle-index-in-array](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1991-find-the-middle-index-in-array) |
+## Counting
+|  |
+| ------- |
+| [1854-maximum-population-year](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1854-maximum-population-year) |
 <!---LeetCode Topics End-->
