@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
 | [0506-relative-ranks](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0506-relative-ranks) |
 | [0724-find-pivot-index](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0867-transpose-matrix) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
 ## Math
 |  |
 | ------- |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
 | [0506-relative-ranks](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0506-relative-ranks) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Heap (Priority Queue)
@@ -130,9 +133,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
 | [1854-maximum-population-year](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1854-maximum-population-year) |
 ## Two Pointers
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
