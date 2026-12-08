@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0001-two-sum) |
+| [0066-plus-one](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0066-plus-one) |
 | [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
 | [0506-relative-ranks](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0506-relative-ranks) |
 | [0724-find-pivot-index](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0724-find-pivot-index) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 ## Binary Search
