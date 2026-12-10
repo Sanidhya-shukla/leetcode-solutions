@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0367-valid-perfect-square) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/2235-add-two-integers) |
 ## Binary Search
 |  |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0943-find-the-shortest-superstring](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [0980-unique-paths-iii](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0980-unique-paths-iii) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Breadth-First Search
 |  |
 | ------- |
