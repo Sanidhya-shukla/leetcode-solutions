@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/2235-add-two-integers) |
+| [2469-convert-the-temperature](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/2469-convert-the-temperature) |
 | [2525-categorize-box-according-to-criteria](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/2525-categorize-box-according-to-criteria) |
 ## Binary Search
 |  |
