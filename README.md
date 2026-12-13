@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0190-reverse-bits) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0943-find-the-shortest-superstring](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [0980-unique-paths-iii](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0980-unique-paths-iii) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0190-reverse-bits) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
