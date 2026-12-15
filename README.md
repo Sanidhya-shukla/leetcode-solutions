@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0066-plus-one) |
 | [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0268-missing-number) |
 | [0506-relative-ranks](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0506-relative-ranks) |
 | [0724-find-pivot-index](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0867-transpose-matrix) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0268-missing-number) |
 | [1512-number-of-good-pairs](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0509-fibonacci-number) |
@@ -73,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
@@ -95,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0190-reverse-bits) |
+| [0268-missing-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0268-missing-number) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0943-find-the-shortest-superstring](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [0980-unique-paths-iii](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0980-unique-paths-iii) |
@@ -136,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0268-missing-number) |
 | [0506-relative-ranks](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0506-relative-ranks) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Heap (Priority Queue)
