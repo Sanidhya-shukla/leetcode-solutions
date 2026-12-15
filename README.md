@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0066-plus-one) |
+| [0136-single-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0268-missing-number) |
 | [0506-relative-ranks](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0506-relative-ranks) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0268-missing-number) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0847-shortest-path-visiting-all-nodes) |
