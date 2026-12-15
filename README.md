@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [1512-number-of-good-pairs](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0943-find-the-shortest-superstring](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [0980-unique-paths-iii](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0980-unique-paths-iii) |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0943-find-the-shortest-superstring](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -144,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0506-relative-ranks](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0506-relative-ranks) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Heap (Priority Queue)
