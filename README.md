@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0943-find-the-shortest-superstring](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1768-merge-strings-alternately](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 ## Hamiltonian Path
 |  |
 | ------- |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1768-merge-strings-alternately](https://github.com/Sanidhya-shukla/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
 |  |
 | ------- |
